@@ -7,7 +7,7 @@
   },
   "servers": [
     {
-      "url": "http://127.0.0.1:54321/rest/v1"
+      "url": "https://oxwcfhnunvbtubjdjjqz.supabase.co/rest/v1"
     }
   ],
   "tags": [
